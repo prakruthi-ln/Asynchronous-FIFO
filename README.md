@@ -33,11 +33,11 @@ Gained practical experience in asynchronous FIFO architecture, Gray-code pointer
 
 ## Simulation Waveform
 
-![Asynchronous FIFO Simulation Waveform](C:\Users\Prakruthi\Pictures\Screenshots)
+![Asynchronous FIFO Simulation Waveform](screenshots/waveform.png)
 
 ## Console Output
 
-![Simulation Console Output](C:\Users\Prakruthi\Pictures\Screenshots)
+![Simulation Console Output](screenshots/console_op.png)
 
 ### Key Waveform Observations
 - **Reset & Initial State:** After `wrst` and `rrst` deassert, pointers start at zero with `empty` asserted (`1`) and `full` deasserted (`0`).
