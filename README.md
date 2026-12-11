@@ -14,7 +14,7 @@ Designed and verified an **Asynchronous FIFO** in Verilog HDL with a layered **S
 - 2-flip-flop synchronizers (`fifo_r2w`, `fifo_w2r`) for Clock Domain Crossing (CDC)
 - Gray-code pointer comparison for `full` and `empty` flag generation
 - Write/read enable gating (`!full`, `!empty`) and synchronous read output in `fifo_mem`
-- Layered SystemVerilog testbench (`transaction`, `generator`, `driver`, `monitor`, `scoreboard`, `fifo_if`) supporting single-burst and back-to-back transfers
+- Layered SystemVerilog testbench (`transaction`, `generator`, `driver`, `monitor`, `scoreboard`, `fifo_if`) supporting single-burst transfers
 
 ## Architecture
 - `fifo_top` – Top-level integration of all FIFO submodules
